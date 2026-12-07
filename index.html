@@ -2,14 +2,20 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>图片展示</title>
 <style>
-  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#111}
-  img{max-width:100%;max-height:100vh;display:block}
+  html,body{margin:0;height:100%;background:#111;overflow:hidden}
+  img{
+    width:100vw;
+    height:100dvh;          /* 兼容手机地址栏伸缩 */
+    object-fit:contain;     /* 关键：等比缩放到能完整看见 */
+    object-position:center;
+    display:block;
+  }
 </style>
 </head>
 <body>
-  <img src="https://github.com/niuxinghua/amazon/blob/main/pictures/scene.jpg?raw=true" alt="scene">
+  <img src="https://niuxinghua.github.io/amazon/pictures/scene.jpg" alt="scene">
 </body>
 </html>
